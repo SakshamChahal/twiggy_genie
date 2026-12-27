@@ -1,27 +1,105 @@
+# ==============================================================================
+# Environment variables, API keys & secrets (NEVER commit!)
+# ==============================================================================
+.env
+.env.*
+!.env.example
+!.env.local.example
+backend/.env
+frontend/.env.local
+frontend/.env
+*.secret
+.secrets/
+*credentials*.json
+*service-account*.json
+*secrets*.json
+*secrets*.yaml
+*secrets*.yml
+*secrets*.txt
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.jks
+id_rsa
+id_rsa.*
+id_ed25519
+id_ed25519.*
+
+# ==============================================================================
 # Python
+# ==============================================================================
 __pycache__/
 *.py[cod]
 *$py.class
+*.so
 venv/
 .venv/
-.pytest_cache/
+env/
+.env_venv/
 *.egg-info/
+.eggs/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+*.sqlite
+*.sqlite3
+*.db
+.ipynb_checkpoints/
 
-# Environment variables & secrets (NEVER commit!)
-.env
-.env.local
-.env.*.local
-backend/.env
-frontend/.env.local
-
-# Node / Next.js
+# ==============================================================================
+# Node.js / Next.js / Frontend
+# ==============================================================================
+node_modules/
 frontend/node_modules/
+.next/
 frontend/.next/
+out/
 frontend/out/
 frontend/next-env.d.ts
+*.tsbuildinfo
+.vercel/
+.turbo/
+.pnp.*
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
 
-# Logs & temp
+# ==============================================================================
+# Logs, temporary files, backups & local dumps
+# ==============================================================================
 *.log
-.DS_Store
-Thumbs.db
+*.tmp
+*.bak
+*.swp
+*.swo
+*~
+*.dump
+*.bson
+tmp/
+temp/
+
+# ==============================================================================
+# IDEs & Operating System files
+# ==============================================================================
 .vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
